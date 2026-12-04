@@ -7,7 +7,7 @@ For my Fundamentals of Computing and Programming (FOCP) project, I built a Grade
 
 2. Objectives
 
-The main goals of this project were to:
+The main goals of this project were to :
 
 Improve my Python programming skills.
 
