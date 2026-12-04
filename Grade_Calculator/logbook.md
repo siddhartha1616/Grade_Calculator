@@ -89,7 +89,7 @@ Key Learning
 
 Understanding the happy path.
 
-Conditional programming.
+Conditional programming .
 
 Making decisions based on data.
 
